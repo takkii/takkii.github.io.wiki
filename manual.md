@@ -1,19 +1,30 @@
 #### 起動
 
 ```markdown
-jekyll s
+# プロジェクトに移動
+cd takkii.github.io
 
-jekyll build
+# 依存ライブラリ解消
+bundle install
+
+# 起動
+bundle exec jekyll s
+
+# ビルド
+bundle exec jekyll build
 ```
 
 
 #### Dcokerから起動
 
 ```markdown
+# ビルド
 docker-compose build
 
+# 起動
 docker-compose up
 
+# 停止
 docker-compose down
 ```
 
