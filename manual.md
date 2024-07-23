@@ -12,6 +12,8 @@ bundle exec jekyll s
 
 # ビルド
 bundle exec jekyll build
+
+※ インターネット接続が必要。
 ```
 
 
