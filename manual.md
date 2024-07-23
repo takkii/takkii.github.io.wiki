@@ -24,21 +24,10 @@ jekyll build
 docker-compose build
 
 docker-compose up
-```
 
-#### Dockerfile
-
-```markdown
-ruby-2.7 ○ ( 起動 )
-pathutil.rb:502: warning: Using the last argument as keyword parameters is deprecated
-
-ruby-3.0 × ( 停止 )
-pathutil.rb:502:in `read': no implicit conversion of Hash into Integer`
-
-ruby-2.6 × ( 停止 )
-Could not find commonmarker-0.17.13 in any of the sources (Bundler::GemNotFound)
+docker-compose down
 ```
 
 [起動確認 -> localhost:4000](http://localhost:4000/)
 
-更新履歴: 2023/06/13
+更新履歴: 2024/07/23
